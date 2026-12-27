@@ -1,0 +1,12 @@
+{
+  "name": "straight-talk",
+  "version": "1.0.0",
+  "description": "Calibrated peer judgment meets tight technical brevity. Stops yes-man flattery without turning agents into contrarians, and cuts filler tokens while keeping code and facts verbatim.",
+  "author": {
+    "name": "Asef0Gondal",
+    "url": "https://github.com/Asef0Gondal"
+  },
+  "homepage": "https://github.com/Asef0Gondal/straight-talk",
+  "repository": "https://github.com/Asef0Gondal/straight-talk",
+  "license": "Apache-2.0"
+}

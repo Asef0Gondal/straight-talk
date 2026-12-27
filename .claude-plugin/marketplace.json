@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "straight-talk",
+  "description": "Calibrated peer judgment and zero-fluff technical brevity for AI coding agents.",
+  "owner": {
+    "name": "Asef0Gondal",
+    "url": "https://github.com/Asef0Gondal"
+  },
+  "plugins": [
+    {
+      "name": "straight-talk",
+      "description": "Calibrated peer judgment meets tight technical brevity. No yes-man flattery, no fake contrarianism, no filler tokens.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

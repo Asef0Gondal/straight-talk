@@ -1,0 +1,18 @@
+{
+  "name": "straight-talk",
+  "displayName": "Straight Talk",
+  "version": "1.0.0",
+  "description": "Calibrated peer judgment meets tight technical brevity. Stops yes-man flattery without turning agents into contrarians, cuts filler tokens, and enforces evidence-first pushback.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Asef0Gondal",
+    "url": "https://github.com/Asef0Gondal"
+  },
+  "homepage": "https://github.com/Asef0Gondal/straight-talk",
+  "repository": "https://github.com/Asef0Gondal/straight-talk",
+  "suggestedPrompts": [
+    "Review my architecture plan — tell me plainly what holds up and what breaks",
+    "Review this diff with one line per real issue; skip nits if it's clean",
+    "Switch to ultra-terse mode for this debugging session"
+  ]
+}

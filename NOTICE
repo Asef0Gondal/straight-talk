@@ -1,0 +1,42 @@
+Straight Talk
+Copyright 2026 Asef0Gondal (https://github.com/Asef0Gondal/straight-talk)
+
+This project adapts and improves ideas and skill structures from two open-source works.
+Neither original author sponsors, endorses, or is affiliated with Straight Talk.
+
+--------------------------------------------------------------------------------
+1. Peer (https://github.com/andykear/Peer)
+   Author: Andrew Kear
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   License URL: https://creativecommons.org/licenses/by/4.0/
+   Full license text: LICENSE-CC-BY-4.0
+
+   Modifications made in Straight Talk:
+   - Added an always-on rules/AGENTS.md trigger + baseline calibration invariants
+     (addressing Peer Round 3's finding that standalone skills auto-load inconsistently
+     and fail to fire on pushback turns).
+   - Integrated neutral-reframe evaluation on Turn 1 ("Ask don't tell", arXiv:2602.23971).
+   - Added tool-first verification guidance for coding agents with file/command access.
+   - Made "facts vs. taste" and post-decision commitment explicit inside SKILL.md.
+   - Added an explicit self-error correction guard under the pushback protocol.
+   - Merged Peer's judgment model with tight, zero-ceremony technical prose.
+
+--------------------------------------------------------------------------------
+2. Caveman voice & review skills (https://github.com/JuliusBrussee/caveman)
+   Copyright 2026 Julius Brussee
+   License: Apache License, Version 2.0
+   License URL: https://www.apache.org/licenses/LICENSE-2.0
+   Full license text: LICENSE
+
+   Trademark notice: "Caveman" and the rock logo are trademarks of Julius Brussee
+   and are not used by this project.
+
+   Modifications made in Straight Talk:
+   - Extracted and rewrote the markdown-only communication and code-review skills
+     (no proxy, no binary engine, no telemetry, no host-specific hook status tracking).
+   - Replaced caveman roleplay / broken-grammar framing with clean ASD-STE100-inspired
+     technical brevity (straight-talk) and roleplay-free fragment mode (straight-terse).
+   - Added Straight Talk anti-sycophancy and anti-contrarian invariants to both terse
+     and code-review workflows (clean diffs return "Clean. No blocking issues.").
+   - Expanded auto-clarity guardrails to cover architectural disagreements alongside
+     security, irreversible actions, and persisted artifacts.
