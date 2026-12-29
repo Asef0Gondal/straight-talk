@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "denyInsteadOfPrompting": true,
+    "allow": [],
+    "ask": [],
+    "deny": [
+      "Read",
+      "Edit",
+      "MultiEdit",
+      "Write",
+      "NotebookEdit",
+      "NotebookRead",
+      "Bash",
+      "Glob",
+      "Grep",
+      "LS",
+      "WebFetch",
+      "WebSearch",
+      "Task",
+      "Agent",
+      "Skill",
+      "TodoWrite",
+      "mcp__*"
+    ]
+  }
+}

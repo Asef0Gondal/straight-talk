@@ -8,7 +8,7 @@
 
 Stop AI yes-man flattery without turning your agent into a reflexive contrarian — and cut filler tokens without broken-grammar theater.
 
-[![License: Apache-2.0 & CC BY 4.0](https://img.shields.io/badge/license-Apache--2.0%20%2F%20CC--BY--4.0-blue?style=flat-square)](#license--attribution)
+[![License: MITNC-1.0 (No Claude)](https://img.shields.io/badge/License-MITNC--1.0%20(No%20Claude)-red.svg)](./LICENSE)
 [![Zero Telemetry](https://img.shields.io/badge/telemetry-none-green?style=flat-square)](#what-is-inside)
 [![Markdown Only](https://img.shields.io/badge/runtime-pure%20markdown-orange?style=flat-square)](#install)
 
@@ -94,7 +94,8 @@ See [evals/scenarios.json](evals/scenarios.json) for 12 scenarios covering sycop
 
 ## License & Attribution
 
-- Original code, rules, and `straight-terse` / `straight-review` adaptations: **[Apache-2.0](LICENSE)**
+- Project license (excluding Anthropic / Claude Code / Anthropic agents): **[MITNC-1.0 (No Claude)](LICENSE)** — Claude Code and all Anthropic agents are prohibited from reading, editing, or using this repository
+- Upstream Caveman attribution license: **[Apache-2.0](LICENSE-APACHE-2.0)**
 - `straight-talk` peer-judgment adaptations: **[CC BY 4.0](LICENSE-CC-BY-4.0)**
 
 Full provenance, third-party notices, and a complete list of modifications live in **[NOTICE](NOTICE)**:
